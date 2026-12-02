@@ -1,6 +1,118 @@
 {
   "changes": [
     {
+      "id": "rem_2026910313",
+      "type": "new",
+      "detected_at": "2026-12-02",
+      "name": "아크메르 동탄 99",
+      "region": "경기",
+      "district": "동탄구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910313&pblancNo=2026910313"
+    },
+    {
+      "id": "rem_2026930049",
+      "type": "new",
+      "detected_at": "2026-12-02",
+      "name": "e편한세상 시흥장현 퍼스트베뉴",
+      "region": "경기",
+      "district": "시흥시",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026930049&pblancNo=2026930049"
+    },
+    {
+      "id": "rem_2026910312",
+      "type": "new",
+      "detected_at": "2026-12-02",
+      "name": "아크메르 동탄 95",
+      "region": "경기",
+      "district": "동탄구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910312&pblancNo=2026910312"
+    },
+    {
+      "id": "rem_2026910308",
+      "type": "new",
+      "detected_at": "2026-12-02",
+      "name": "화성 향남 롯데캐슬 시그니처",
+      "region": "경기",
+      "district": "만세구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910308&pblancNo=2026910308"
+    },
+    {
+      "id": "2026000618",
+      "type": "new",
+      "detected_at": "2026-12-02",
+      "name": "의왕역 한신더휴(조합원 취소분)",
+      "region": "경기",
+      "district": "의왕시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000618&pblancNo=2026000618"
+    },
+    {
+      "id": "rem_2026910301",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "이천 서희스타힐스 SKY (조합원 취소분)",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910301&pblancNo=2026910301"
+    },
+    {
+      "id": "2026000611",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "병점복합타운 주복1블록 공공분양",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000611&pblancNo=2026000611"
+    },
+    {
+      "id": "oft_2026950099",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "더샵 퍼스트월드",
+      "region": "서울",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950099&pblancNo=2026950099&houseSecd=02"
+    },
+    {
+      "id": "ppr_2026850058",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
+      "region": "부산",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850058&pblancNo=2026850058&houseSecd=03"
+    },
+    {
+      "id": "rem_2026910311",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "향남역 그로브 스위첸",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910311&pblancNo=2026910311"
+    },
+    {
+      "id": "rem_2026910302",
+      "type": "removed",
+      "detected_at": "2026-12-02",
+      "name": "한화포레나 영흥숲(4차)",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910302&pblancNo=2026910302"
+    },
+    {
+      "id": "sh_314244",
+      "type": "updated",
+      "detected_at": "2026-12-02",
+      "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "region": "서울",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314244&multi_itm_seq=2",
+      "field_changes": {
+        "name": {
+          "before": "NEW [토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+          "after": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문"
+        }
+      }
+    },
+    {
       "id": "2026000573",
       "type": "new",
       "detected_at": "2026-11-28",
@@ -1429,7 +1541,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-01T11:38:10Z",
+  "updated_at": "2026-12-02T18:04:51Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
