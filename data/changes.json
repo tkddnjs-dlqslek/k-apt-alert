@@ -1,6 +1,122 @@
 {
   "changes": [
     {
+      "id": "2026000617",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "의정부법조타운지구 S3블록 공공분양주택",
+      "region": "경기",
+      "district": "의정부시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+    },
+    {
+      "id": "2026000595",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "용인반도체클러스터 라온프라이빗 파크원",
+      "region": "경기",
+      "district": "처인구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000595&pblancNo=2026000595"
+    },
+    {
+      "id": "oft_2026950102",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "왕십리역 어반홈스 A동",
+      "region": "서울",
+      "district": "성동구",
+      "house_category": "오피스텔/도시형",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02"
+    },
+    {
+      "id": "2026000621",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "의정부법조타운지구 S1블록 공공분양주택",
+      "region": "경기",
+      "district": "의정부시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000621&pblancNo=2026000621"
+    },
+    {
+      "id": "opt_2026940271",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "두정역 푸르지오 그랑피크",
+      "region": "충남",
+      "district": "서북구",
+      "house_category": "임의공급",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940271&pblancNo=2026940271"
+    },
+    {
+      "id": "rem_2026910310",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "계양신도시 카이브 유보라(AC3BL)",
+      "region": "인천",
+      "district": "계양구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310"
+    },
+    {
+      "id": "oft_2026950100",
+      "type": "new",
+      "detected_at": "2026-12-05",
+      "name": "호반써밋 에디션 위례",
+      "region": "경기",
+      "district": "하남시",
+      "house_category": "오피스텔/도시형",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950100&pblancNo=2026950100&houseSecd=02"
+    },
+    {
+      "id": "opt_2026940266",
+      "type": "removed",
+      "detected_at": "2026-12-05",
+      "name": "금정역 개성로니엘(5차)",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940266&pblancNo=2026940266"
+    },
+    {
+      "id": "2026000574",
+      "type": "removed",
+      "detected_at": "2026-12-05",
+      "name": "송도 대광로제비앙 모아엘가",
+      "region": "인천",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000574&pblancNo=2026000574"
+    },
+    {
+      "id": "2026000589",
+      "type": "removed",
+      "detected_at": "2026-12-05",
+      "name": "트리븐 가흥",
+      "region": "경북",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000589&pblancNo=2026000589"
+    },
+    {
+      "id": "2026000573",
+      "type": "removed",
+      "detected_at": "2026-12-05",
+      "name": "세종스마트시티 엘 수자인(행정중심복합도시 5-1생활권 L11블록, 꽃나루마을 28단지)",
+      "region": "세종",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000573&pblancNo=2026000573"
+    },
+    {
+      "id": "sh_314336",
+      "type": "updated",
+      "detected_at": "2026-12-05",
+      "name": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)",
+      "region": "서울",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314336&multi_itm_seq=2",
+      "field_changes": {
+        "name": {
+          "before": "NEW [청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)",
+          "after": "[청년형] 특화형 매입임대주택(금천구) 입주자 모집 공고(운영기관 : 사단법인 가치있는누림)"
+        }
+      }
+    },
+    {
       "id": "sh_314336",
       "type": "new",
       "detected_at": "2026-12-04",
@@ -1497,7 +1613,7 @@
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940242&pblancNo=2026940242"
     }
   ],
-  "updated_at": "2026-12-04T11:30:25Z",
+  "updated_at": "2026-12-05T04:11:28Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
