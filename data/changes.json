@@ -1,6 +1,64 @@
 {
   "changes": [
     {
+      "id": "rem_2026910315",
+      "type": "new",
+      "detected_at": "2026-12-10",
+      "name": "중앙하이츠 구성 플랫폼시티",
+      "region": "경기",
+      "district": "기흥구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910315&pblancNo=2026910315"
+    },
+    {
+      "id": "opt_2026940269",
+      "type": "new",
+      "detected_at": "2026-12-10",
+      "name": "풍무역세권 수자인 그라센트 2차(6차)",
+      "region": "경기",
+      "district": "김포시",
+      "house_category": "임의공급",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269"
+    },
+    {
+      "id": "2026000592",
+      "type": "removed",
+      "detected_at": "2026-12-10",
+      "name": "경북도청 푸르지오 퍼스티온",
+      "region": "경북",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000592&pblancNo=2026000592"
+    },
+    {
+      "id": "rem_2026910310",
+      "type": "removed",
+      "detected_at": "2026-12-10",
+      "name": "계양신도시 카이브 유보라(AC3BL)",
+      "region": "인천",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910310&pblancNo=2026910310"
+    },
+    {
+      "id": "2026000588",
+      "type": "removed",
+      "detected_at": "2026-12-10",
+      "name": "일광 THE S",
+      "region": "부산",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000588&pblancNo=2026000588"
+    },
+    {
+      "id": "sh_314619",
+      "type": "updated",
+      "detected_at": "2026-12-10",
+      "name": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+      "region": "서울",
+      "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=314619&multi_itm_seq=2",
+      "field_changes": {
+        "name": {
+          "before": "NEW [토지임대부 사회주택] 옥류서원 입주자 모집 공고문",
+          "after": "[토지임대부 사회주택] 옥류서원 입주자 모집 공고문"
+        }
+      }
+    },
+    {
       "id": "rem_2026910320",
       "type": "new",
       "detected_at": "2026-12-09",
@@ -1721,7 +1779,7 @@
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940242&pblancNo=2026940242"
     }
   ],
-  "updated_at": "2026-12-09T07:34:35Z",
+  "updated_at": "2026-12-10T11:11:16Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
