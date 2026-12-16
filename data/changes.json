@@ -1,6 +1,46 @@
 {
   "changes": [
     {
+      "id": "oft_2026950102",
+      "type": "removed",
+      "detected_at": "2026-12-16",
+      "name": "왕십리역 어반홈스 A동",
+      "region": "서울",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950102&pblancNo=2026950102&houseSecd=02"
+    },
+    {
+      "id": "rem_2026910314",
+      "type": "removed",
+      "detected_at": "2026-12-16",
+      "name": "천왕역 모아엘가 트레뷰(12차)",
+      "region": "서울",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910314&pblancNo=2026910314"
+    },
+    {
+      "id": "rem_2026910319",
+      "type": "removed",
+      "detected_at": "2026-12-16",
+      "name": "남춘천 센트레빌",
+      "region": "강원",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910319&pblancNo=2026910319"
+    },
+    {
+      "id": "rem_2026910316",
+      "type": "removed",
+      "detected_at": "2026-12-16",
+      "name": "연산 센텀 월드메르디앙",
+      "region": "부산",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910316&pblancNo=2026910316"
+    },
+    {
+      "id": "opt_2026940269",
+      "type": "removed",
+      "detected_at": "2026-12-16",
+      "name": "풍무역세권 수자인 그라센트 2차(6차)",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940269&pblancNo=2026940269"
+    },
+    {
       "id": "ppr_2026850059",
       "type": "new",
       "detected_at": "2026-12-15",
@@ -1639,17 +1679,9 @@
           "after": "[토지지원 사회주택]에어스페이스 신림3호점_어울리 입주자 모집 공고"
         }
       }
-    },
-    {
-      "id": "rem_2026910291",
-      "type": "removed",
-      "detected_at": "2026-11-15",
-      "name": "송도자이 더 스타(3차)",
-      "region": "인천",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910291&pblancNo=2026910291"
     }
   ],
-  "updated_at": "2026-12-15T16:33:20Z",
+  "updated_at": "2026-12-16T10:09:28Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
