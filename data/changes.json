@@ -1,6 +1,32 @@
 {
   "changes": [
     {
+      "id": "2026000634",
+      "type": "new",
+      "detected_at": "2026-12-17",
+      "name": "영등 해모로 에클라임",
+      "region": "전북",
+      "district": "익산시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000634&pblancNo=2026000634"
+    },
+    {
+      "id": "2026000617",
+      "type": "removed",
+      "detected_at": "2026-12-17",
+      "name": "의정부법조타운지구 S3블록 공공분양주택",
+      "region": "경기",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000617&pblancNo=2026000617"
+    },
+    {
+      "id": "rem_2026910317",
+      "type": "removed",
+      "detected_at": "2026-12-17",
+      "name": "형곡 센트럴 아테라",
+      "region": "경북",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910317&pblancNo=2026910317"
+    },
+    {
       "id": "oft_2026950102",
       "type": "removed",
       "detected_at": "2026-12-16",
@@ -1681,7 +1707,7 @@
       }
     }
   ],
-  "updated_at": "2026-12-16T10:09:28Z",
+  "updated_at": "2026-12-17T03:08:22Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
