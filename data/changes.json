@@ -1,6 +1,154 @@
 {
   "changes": [
     {
+      "id": "opt_2026940275",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "고촌센트럴자이(15차)",
+      "region": "경기",
+      "district": "김포시",
+      "house_category": "임의공급",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940275&pblancNo=2026940275"
+    },
+    {
+      "id": "2026000648",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "수원당수지구 B-3블록 공공분양주택",
+      "region": "경기",
+      "district": "권선구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000648&pblancNo=2026000648"
+    },
+    {
+      "id": "rem_2026910325",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "더샵 트리센트(조합원 자격상실 세대분)",
+      "region": "부산",
+      "district": "남구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910325&pblancNo=2026910325"
+    },
+    {
+      "id": "2026000642",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "지웰 엘리움 양주 덕계역(2회차)",
+      "region": "경기",
+      "district": "양주시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000642&pblancNo=2026000642"
+    },
+    {
+      "id": "2026000616",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "검단 서해그랑블 라비에",
+      "region": "인천",
+      "district": "검단구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000616&pblancNo=2026000616"
+    },
+    {
+      "id": "2026000641",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "엘리프 진주",
+      "region": "경남",
+      "district": "진주시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000641&pblancNo=2026000641"
+    },
+    {
+      "id": "2026000645",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "힐스테이트 고덕엘리스트 A34BL",
+      "region": "경기",
+      "district": "평택시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000645&pblancNo=2026000645"
+    },
+    {
+      "id": "2026000628",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "영종에테르자이르네",
+      "region": "인천",
+      "district": "영종구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000628&pblancNo=2026000628"
+    },
+    {
+      "id": "rem_2026910323",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "동탄신도시 금강펜테리움 6차 센트럴파크(A59BL)(4차)",
+      "region": "경기",
+      "district": "동탄구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910323&pblancNo=2026910323"
+    },
+    {
+      "id": "rem_2026910330",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "호반써밋 초량",
+      "region": "부산",
+      "district": "동구",
+      "house_category": "APT잔여세대",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910330&pblancNo=2026910330"
+    },
+    {
+      "id": "2026000620",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "괴정역 푸르지오 더 센트럴",
+      "region": "부산",
+      "district": "사하구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000620&pblancNo=2026000620"
+    },
+    {
+      "id": "2026000613",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "장안 솔렌시아 아파트",
+      "region": "서울",
+      "district": "동대문구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000613&pblancNo=2026000613"
+    },
+    {
+      "id": "2026000569",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "에르노 클래식 청주",
+      "region": "충북",
+      "district": "청원구",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000569&pblancNo=2026000569"
+    },
+    {
+      "id": "2026000646",
+      "type": "new",
+      "detected_at": "2026-12-23",
+      "name": "힐스테이트 고덕엘리스트 A35BL",
+      "region": "경기",
+      "district": "평택시",
+      "house_category": "APT",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTLttotPblancDetail.do?houseManageNo=2026000646&pblancNo=2026000646"
+    },
+    {
+      "id": "ppr_2026850059",
+      "type": "removed",
+      "detected_at": "2026-12-23",
+      "name": "부경경마공원역 대방 디에트르 더리버(AP1BL)",
+      "region": "부산",
+      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026850059&pblancNo=2026850059&houseSecd=03"
+    },
+    {
       "id": "sh_315155",
       "type": "new",
       "detected_at": "2026-12-22",
@@ -1595,7 +1743,7 @@
       "url": "https://www.i-sh.co.kr/app/lay2/program/S48T1581C563/www/brd/m_247/view.do?seq=313647&multi_itm_seq=2"
     }
   ],
-  "updated_at": "2026-12-22T03:44:23Z",
+  "updated_at": "2026-12-23T03:12:45Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
