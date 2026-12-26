@@ -1455,63 +1455,9 @@
       "name": "강동한강 디에트르",
       "region": "서울",
       "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940257&pblancNo=2026940257"
-    },
-    {
-      "id": "gh_65333",
-      "type": "removed",
-      "detected_at": "2026-11-25",
-      "name": "안성공도 참아름 국민임대주택 예비입주자 모집공고문",
-      "region": "경기",
-      "url": "https://www.gh.or.kr/gh/announcement-of-salerental001.do?mode=view&articleNo=65333"
-    },
-    {
-      "id": "opt_2026940260",
-      "type": "removed",
-      "detected_at": "2026-11-25",
-      "name": "더샵 분당센트로(7차)",
-      "region": "경기",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940260&pblancNo=2026940260"
-    },
-    {
-      "id": "rem_2026910307",
-      "type": "removed",
-      "detected_at": "2026-11-25",
-      "name": "인천 검단신도시 AB13블록 호반써밋Ⅲ",
-      "region": "인천",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026910307&pblancNo=2026910307"
-    },
-    {
-      "id": "oft_2026950098",
-      "type": "removed",
-      "detected_at": "2026-11-25",
-      "name": "아르뮤제자이",
-      "region": "경기",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950098&pblancNo=2026950098&houseSecd=02"
-    },
-    {
-      "id": "opt_2026940264",
-      "type": "removed",
-      "detected_at": "2026-11-25",
-      "name": "용인 고림 동문 디 이스트",
-      "region": "경기",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectAPTRemndrLttotPblancDetailView.do?houseManageNo=2026940264&pblancNo=2026940264"
-    },
-    {
-      "id": "oft_2026950097",
-      "type": "updated",
-      "detected_at": "2026-11-25",
-      "name": "힐스테이트 오송레이크센트럴 2단지",
-      "region": "충북",
-      "url": "https://www.applyhome.co.kr/ai/aia/selectPRMOLttotPblancDetailView.do?houseManageNo=2026950097&pblancNo=2026950097&houseSecd=02",
-      "field_changes": {
-        "name": {
-          "before": "힐스테이트 오송레이크센트럴",
-          "after": "힐스테이트 오송레이크센트럴 2단지"
-        }
-      }
     }
   ],
-  "updated_at": "2026-12-25T02:58:01Z",
+  "updated_at": "2026-12-26T02:50:46Z",
   "first_diff_date": null,
   "tracking_status": "ready",
   "retention_days": 30,
